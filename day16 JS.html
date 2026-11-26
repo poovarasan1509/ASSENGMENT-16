@@ -7,11 +7,203 @@
     <script>
         console.log("--------advanced arrays---------");
 
-        console .log("TASK 1 insert the multiple element......")
+        console .log("TASK 1 insert the multiple element......");
 
         let arr = [10 , 20 , 30 , 40]
         arr .splice(2,1, 50 , 60);
         console.log (arr);
+
+        
+        console.log("TASK2 remove the last two elements");
+
+         let arr = [10, 20, 30, 40, 50];
+         arr.splice(-2, 2);
+         console.log(arr);
+
+
+         console.log("TASK3 EXTRACT THE LAST FOUR ELEMENT");
+
+         let arr = [10, 20, 30, 40, 50, 60];
+         let result = arr.slice(-4);
+         console.log(result);
+
+
+         console.log("TASK4 CONVERT ALL STRIMG TO LOWER CASE");
+ 
+         let names = ["POOVARASAN", "RAJ", "KUMAR"];
+         let result = names.map(name => name.toLowerCase());
+         console.log(result);
+
+
+         console.log("TASK 5 ADD 100 TO EVERY NUMBER USING");
+
+            let arr = [10, 20, 30, 40];
+            let result = arr.map(num => num + 100);
+            console.log(result);
+           
+
+           console.log("TASK 7 FILTER NAMES STRATING WITH A");
+           
+            let names = ["Arun", "Bala", "Ajay", "Kumar", "Anu"];
+            let result = names.filter(name => name.startsWith("A"));
+            console.log(result);
+
+
+            console.log("TASK 8 FIND THE FIRST NEGATIVE NIMBERS");
+
+            let arr = [10, 20, -5, -15, 30];
+            let result = arr.find(num => num < 0);
+            console.log(result);
+
+
+            console.log("TASK 10 COLCULOR THE AVERAGE USE REDUCE");
+
+            let arr = [10, 20, 30, 40, 50];
+           let sum = arr.reduce((total, num) => total + num, 0);
+          let average = sum / arr.length;
+
+          console.log("Sum:", sum);
+          console.log("Average:", average)
+
+
+
+           console.log("TASK 12 FIND THE MINIMUM VALUE  ");
+
+            let arr = [45, 20, 10, 50, 5, 30];
+             let result = arr.reduce((min, num) => { 
+
+             });
+            console.log(result);
+
+              console.log("TASK 13 USE MAP() TO CALCULATE 18% GST FOR PRODUCT ");
+
+           let prices = [100, 200, 300, 400];
+           let result = prices.map(price => price * 0.18);
+           console.log(result);
+
+     console.log("TASK 15 FIND THE FIRST EMPLOYEE WHOSE SALARY IS ABOUT 50000  ");
+
+            let employees = [
+         {name: "Arun", salary: 30000},
+         {name: "Bala", salary: 45000},
+         {name: "Kumar", salary: 60000},
+         {name: "Raj", salary: 70000}
+           ];
+
+        let result = employees.find(emp => emp.salary > 50000);
+        console.log(result);
+   
+
+        console.log("TASK 16 REMOVE THE MIDDLE ELEMENT USIND SPLICE()....")
+      
+        let arr = [10, 20, 30, 40, 50];
+    
+        let middle = Math.floor(arr.length / 2);
+        arr.splice(middle, 1);
+        console.log(arr);
+
+      ;console.log("TASK 18 COPY PART OF ARRAY USING SPLICE ");
+
+       let arr = [10, 20, 30, 40, 50, 60];
+       let result = arr.slice(1, 4);
+       console.log(result);
+
+
+    console.log("TASK 19 USE MAP() TO CREAT ARRAY OF CUBES ");
+
+       let arr = [2, 3, 4, 5];
+       let result = arr.map(num => num ** 3);
+       console.log(result);
+
+
+    console.log("TASK 20  COMBINE FILTER AND MAP TO DOUBLE ONLY EVEN NUMBERS");
+       let arr = [1, 2, 3, 4, 5, 6, 7, 8];
+       let result = arr
+
+        .filter(num => num % 2 === 0)
+           .map(num => num * 2);
+
+           console.log(result);
+
+
+          console.log("DESTRUCTURING Task");
+
+          console.log("TASK 21 STORE THE FIRST TWO NUMBER SEPARETE VARIBLE");
+
+           let numbers = [10, 20, 30, 40, 50];
+           let [a, b] = numbers;
+
+            console.log(a);
+            console.log(b);
+
+
+         
+         console.log("TASK 22 ARRAY DESTRUCTURING WITH REST OPERTORS");
+
+         let colors = ["Red", "Blue", "Green", "Yellow", "Pink"];
+         let [first, second, ...remaining] = colors;
+
+         console.log(first);
+         console.log(second);
+         console.log(remaining);
+
+
+         console.log("TASK 23 DESTRUCTURING TO EXTRACT ALL VALUES");
+
+          Let person = {
+          name: "Tom",
+          age: 21,
+          city: "Pondicherry"
+         };
+
+         let { name, age, city } = person;
+         console.log(name);
+         console.log(age);
+         console.log(city);
+
+
+         console.log("TASK 24 OBJECT CONTAINING STUDENT DETAILS AND RENAME PROPERTY");
+
+         let student = {
+         name: "Tom",
+          age: 21,
+        city: "Pondicherry"
+        };
+
+       let { name: studentName, age, city } = student;
+
+         console.log(studentName);
+         console.log(age);
+         console.log(city);
+
+
+         CONSOLE.log("REST OPERTOR TASKS");
+
+         console.log("TASK 25 SUM OF ANY NUMBERS OF ARGUMENTS");
+
+           function addNumbers(...numbers) {
+           let sum = 0;
+
+           for (let num of numbers) {
+           sum += num;
+          }
+
+          return sum;
+         }
+         console.log(addNumbers(10, 20, 30));
+         console.log(addNumbers(5, 10, 15, 20));
+         
+
+         console.log("TASK 26 FIRST ARGUMENT AS NAME REMANING ARGUMENT IN AN ARRAYS ");
+
+         function studentDetails(name, ...details) {
+         console.log("Name:", name);
+         console.log("Details:", details);
+          }
+
+         studentDetails("Tom", 21, "Pondicherry", "B.Tech");
+
+
          
         
 
